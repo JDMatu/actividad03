@@ -1,0 +1,13 @@
+# SSMS / Visual Studio
+.vs/
+*.suo
+*.user
+*.ssmssqlproj.user
+# Respaldos y temporales
+*.bak
+*.tmp
+~$*
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
