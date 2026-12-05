@@ -1,0 +1,16 @@
+id_cliente,nombre,correo,ciudad,segmento,fecha_registro,fecha_actualizacion
+1003,María Jiménez,maria.jimenez@empresa.cr,Heredia,Estandar,2024-02-20,2026-12-01
+1004,José Vargas,jose.vargas@correo.com,Cartago,Premium,2024-03-22,2026-12-01
+1005,Laura Solís,laura.solis@correo.com,Alajuela,Premium,2024-04-10,2026-12-01
+1006,Andrés Castro,andres.castro@correo.com,Puntarenas,Corporativo,2023-05-09,2026-12-01
+1007,Sofía Ramírez,sofia.ramirez@correo.com,Cartago,Corporativo,2024-06-18,2026-12-01
+1008,Diego Herrera,diego.herrera@correo.com,Guanacaste,Premium,2024-07-01,2026-12-01
+1009,Valeria Rojas,valeria.rojas@correo.com,San José,Corporativo,2024-08-12,2026-11-20
+1009,Valeria Rojas Soto,valeria.rojas@correo.com,San José,Corporativo,2024-08-12,2026-12-01
+1011,Camila Brenes,CAMILA.BRENES@CORREO.COM, san josé ,PREMIUM,2026-11-15,2026-12-01
+1012,Esteban Núñez,esteban.nunez@correo.com,Heredia,Estandar,2026-11-20,2026-12-01
+ABC,Pedro Invalido,pedro.invalido@correo.com,Heredia,Premium,2026-11-01,2026-12-01
+1013,Lucía Méndez,lucia.mendez.correo.com,Cartago,Estandar,2026-11-02,2026-12-01
+1014,Ricardo Salas,ricardo.salas@correo.com,Alajuela,VIP,2026-11-03,2026-12-01
+1015,,sin.nombre@correo.com,Limón,Estandar,2026-11-04,2026-12-01
+1016,Fernanda Arias,fernanda.arias@correo.com,Puntarenas,Premium,2026-13-40,2026-12-01

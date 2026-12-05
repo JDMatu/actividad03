@@ -1,0 +1,11 @@
+id_cliente,nombre,correo,ciudad,segmento,fecha_registro,fecha_actualizacion
+1001,Ana Rodríguez,ANA.RODRIGUEZ@CORREO.COM,San José,Premium,2024-01-15,2026-11-01
+1002,  Carlos Mora ,carlos.mora@correo.com,Alajuela,estandar,2024-02-03,2026-11-01
+1003,María Jiménez,maria.jimenez@correo.com,Heredia,Estándar,2024-02-20,2026-11-01
+1004,José Vargas,jose.vargas@correo.com,Cartago,Estandar,2024-03-22,2026-11-01
+1005,Laura Solís,laura.solis@correo.com,  heredia  ,PREMIUM,2024-04-10,2026-11-01
+1006,Andrés Castro,andres.castro@correo.com,Puntarenas,Corporativo,2024-05-09,2026-11-01
+1007,Sofía Ramírez,sofia.ramirez@correo.com,Limón,Estandar,2024-06-18,2026-11-01
+1008,Diego Herrera,diego.herrera@correo.com,Guanacaste,Premium,2024-07-01,2026-11-01
+1009,Valeria Rojas,valeria.rojas@correo.com,San José,Corporativo,2024-08-12,2026-11-01
+1010,"Pablo Quesada",pablo.quesada@correo.com,San Carlos,Estandar,2024-09-30,2026-11-01
