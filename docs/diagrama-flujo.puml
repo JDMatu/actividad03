@@ -1,0 +1,32 @@
+@startuml diagrama-flujo
+title Arquitectura Medallion - Actividad 03 (ClientesMedallion)
+
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam rectangle {
+  RoundCorner 12
+}
+
+rectangle "<b>Archivos CSV</b>\nclientes_lote_inicial.csv\nclientes_lote_posterior.csv\n(data/source)" as CSV
+
+rectangle "<b>BRONZE</b>\nbronze.ClienteRaw\ndato crudo como texto\n+ lote, archivo, fecha, fila\n\nscript 02" as BRONZE #F6E3D5
+
+rectangle "<b>SILVER (stage)</b>\nstage.Cliente\nlimpio, tipado, validado\nsin duplicados\n\nscript 03" as SILVER #E8ECF2
+
+rectangle "<b>GOLD</b>\ngold.DimCliente (SCD0, 1, 3, 4)\ngold.DimClienteSCD2\ngold.HistClienteSCD4\ngold.DimClienteSCD6\ngold.ReporteCambioSCD0\n\nscripts 04, 05 y 06" as GOLD #FBEFC8
+
+rectangle "<b>Rechazados</b>\nstage.ClienteRechazado\nfila original + motivo" as RECH
+
+rectangle "<b>Control</b>\netl.LoteCarga\nINGESTADO -> VALIDADO -> PUBLICADO" as CTRL #EEEEEE
+
+CSV --> BRONZE : BULK INSERT
+BRONZE --> SILVER : limpiar y validar
+SILVER --> GOLD : aplicar SCD
+SILVER --> RECH : invalidas
+
+BRONZE ..> CTRL
+SILVER ..> CTRL
+GOLD ..> CTRL
+
+@enduml
